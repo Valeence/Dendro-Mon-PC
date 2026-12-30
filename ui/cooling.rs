@@ -230,7 +230,7 @@ impl Panel {
             true,
         );
         let source = if matches!(part, Part::Front | Part::Rear) && build.rig.reference(part) {
-            "CAO Noctua simplifiée"
+            "Modèle 3D Dendro"
         } else {
             current.source.label()
         };
