@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "id": "pc",
+  "repository": "Valeence/Dendro-Mon-PC",
+  "version": "1.0.0",
+  "engine": "win32",
+  "fr": {
+    "title": "Mon PC",
+    "tag": "Vue 3D et refroidissement",
+    "body": "Explore ton montage en 3D, surveille les températures et règle tes ventilateurs et ta pompe."
+  },
+  "en": {
+    "title": "My PC",
+    "tag": "3D view and cooling",
+    "body": "Explore your build, follow temperatures and adjust fan and pump curves."
+  },
+  "tray": [
+    "pc"
+  ]
+}
